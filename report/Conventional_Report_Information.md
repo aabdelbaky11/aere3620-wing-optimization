@@ -5,7 +5,7 @@
 
 ## 1
 
-- 
+- I talked mostly in class with the professor about the convergence. He assured me it a sufficient convergence but asked me to send an image of my residuals for confirmation. The email from the professor is called Professor's_Approval.png.
 ---
 
 ## 2
