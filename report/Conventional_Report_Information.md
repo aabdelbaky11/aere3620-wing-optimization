@@ -17,7 +17,7 @@ I wasn't able to attain the csv file of data points for the C008_conv CD monitor
 
 ## 3
 
-Below are the times it took to setup up the simulation files. Initialization and Run times were excluded from the numbers, but trouble shooting issues that came up while a simulation was running was taken into account.
+Below are the times it took to setup up the simulation files. Initialization and Run times were excluded from the numbers, but trouble shooting issues that came up while a simulation was running were taken into account.
 
 ---
 
