@@ -39,7 +39,7 @@ Disregard all information from the previous baseline simulation. It was a mistak
 
 ## Mesh Quality
 
-| Mesh Parameter | Value |
+| C000 | C005 | | C008 |
 |:---------------|------:|
 | Cell Count | 439,710 |
 | Maximum Skewness Angle | 78.10109° |
