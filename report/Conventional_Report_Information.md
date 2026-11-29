@@ -40,7 +40,7 @@ Disregard all information from the previous baseline simulation. It was a mistak
 ## Mesh Quality
 
 | C000 | C005 | | C008 |
-|:---------------|------:|
+|:--------|-------|------:|
 | Cell Count | 439,710 |
 | Maximum Skewness Angle | 78.10109° |
 | Minimum Cell Volume | 3.376389 × 10⁻⁹ m³ |
