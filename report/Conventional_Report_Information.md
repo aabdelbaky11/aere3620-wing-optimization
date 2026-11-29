@@ -22,7 +22,7 @@ Below are the times it took to setup up the simulation files. Initialization and
 ---
 
 | C000 | C005 | C008 |
-|:--------|------------:|---|
+|---|---|---|
 | 4 hours | 2.5 hours | 2.5 hours |
 
 > **Note:** The first sim file took much longer to create as it was made as a template to streamline the process of creating each consecutive simulation and establish baseline results.
