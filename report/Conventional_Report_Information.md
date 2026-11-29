@@ -42,11 +42,11 @@ Disregard all information from the previous baseline simulation. It was a mistak
 | C000 | C005 | | C008 |
 |:--------|-------|------:|
 | Cell Count | 439,710 |
-| Maximum Skewness Angle | 78.10109° |
-| Minimum Cell Volume | 3.376389 × 10⁻⁹ m³ |
-| Maximum Aspect Ratio | 1.000000 |
-| Minimum Aspect Ratio | 0.07667843 |
-| Maximum Wall Y+ | 96.4 |
-| Minimum Wall Y+ | 31 |
+| Maximum Skewness Angle | 78.10109° | | 
+| Minimum Cell Volume | 3.376389 × 10⁻⁹ m³ | | 
+| Maximum Aspect Ratio | 1.000000 | | 
+| Minimum Aspect Ratio | 0.07667843 | | 
+| Maximum Wall Y+ | 96.4 | |
+| Minimum Wall Y+ | 31 | |
 
 > **Cell Count Note:** This value is very close to the upper limit. This was done intentionally to increase fidelity and attempt to lower residual convergence. This value will be monitored closely in the following iterations to ensure is does not cross the upper bound.
